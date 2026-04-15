@@ -1,0 +1,264 @@
+body {
+    background-color:#f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar hover effect */
+.nav-hover {
+    transition: 0.3s;
+}
+
+.nav-hover:hover {
+    color: #ffc107 !important;
+    transform: translateY(-2px);
+}
+
+/* Buttons hover */
+ .btn-outline-warning:hover {
+    background-color: #ffc107;
+    color: #000;
+}
+
+ /* Brand styling  */
+ .navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.layout{
+    display: flex;
+    min-height: 100vh;
+}
+
+
+
+
+
+.main-content{
+flex:1;
+padding:30px;
+}
+.news-cards
+{
+ display:flex;
+gap:20px;
+flex-wrap:wrap;
+ border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+
+}
+.news-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.card
+{
+background:#fff;
+border:none;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 6px 18px rgba(0,0,0,0.08);
+transition:all .3s ease;
+padding:0;
+}
+.news-card a {
+  text-decoration: none;
+  color: white;
+}
+
+.news-card a:hover {
+  text-decoration: underline;
+}
+.card:hover{
+transform:translateY(-6px) scale(1.02);
+box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+.badge {
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+
+
+.main-content{
+flex:1;
+padding:30px;
+}
+
+.news-cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.news-card{
+flex:1 1 200px;
+}
+.card-img-top{
+height:350px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.card:hover .card-img-top{
+transform:scale(1.05);
+
+}
+
+/* sidebar */
+
+.layout{
+display:flex;
+min-height:100vh;
+}
+
+.sidebar{
+width:350px;
+padding:20px;
+background:#eaedf2;
+/* background: linear-gradient(135deg, #000000, #312403);; */
+ box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+.card {
+    background-color: #2a2929;
+    color: #f0e68c;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+}
+/* .live{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ccc;
+ text-align: center;
+} */
+
+.teams-row {
+    display: flex;
+    width: 100%; 
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.team {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 45%;
+}
+
+.team.away {
+    flex-direction: row-reverse;
+    text-align: right;
+    margin: 5px;
+}
+
+.team img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid #f0e68c;
+}
+
+.score-row {
+    width: 100%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-box {
+    background-color: #1a1a1a;
+    color: #ffd700;
+    padding: 5px 20px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 1px solid #333;
+}
+
+
+.vs{
+    font-weight: bold;
+    color: #ffd700;
+    margin: 0 10px;
+    flex-shrink: 0; 
+    z-index: 1;
+}
+
+
+
+
+
+
+
+
+
+
+footer.footer {
+    background: linear-gradient(135deg, #000000, #3e3a0f); /* black to dark yellow */
+    color: #f0e68c;
+    font-family: 'Arial', sans-serif;
+    padding: 25px 20px;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    margin: 10px 20px;
+    text-align: center;
+}
+
+.footer-section h3 {
+    color: #ffd700;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px; 
+}
+
+.social-icons a {
+    color: #f0e68c;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border: 1px solid #f0e68c;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #ffd700;
+    color: #000;
+    border-color: #ffd700;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #444;
+    padding-top: 12px;
+    font-size: 13px;
+    color: #ccc;
+}

@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/stats.css" />
+      <link rel="stylesheet" href="./css/home.css" />
+
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning" href="#">HAPPENS NOW</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover " href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover " href="matches.html">Matches</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover " href="standing.html">Standings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link nav-hover active" href="stats.html">Stats</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex gap-2">
+                    <button class="btn btn-outline-warning px-4">Login</button>
+                    <button class="btn btn-warning px-4 text-dark fw-semibold">
+                        Sign Up
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="body">
+        <section class="title-section">
+            <h2>Statistics</h2>
+            <div class="sort">
+                <label onclick="sortByGoals()">Sort By Goals</label>
+                <label onclick="sortByYellow()">Sort By Yellow Card</label>
+                <label onclick="sortByRed()">Sort By Red Card</label>
+            </div>
+            
+        </section>
+        <main class="table container table-responsive ">
+
+
+            <table>
+                <thead class="table-dark">
+                    <tr>
+                        <th>Player Name</th>
+                        <th>Player Photo</th>
+                        <th>Team Name</th>
+                        <th>Team logo</th>
+                        <th>Num of Goals</th>
+                        <th>Num of Yellow cards</th>
+                        <th>Num of Red cards</th>
+                    </tr>
+                </thead>
+
+                <tbody id="statsTable" class="table-body">
+
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>mohamed salah</td>
+                        <td><img style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;"
+                                src="images/logo.png" alt=""></td>
+                        <td> Juventus FC</td>
+                        <td> <img style="width: 50px; height: 50px; object-fit: contain;" src="images/team_logo.png"
+                                alt="Juventus FC"></td>
+                        <td>6</td>
+                        <td>3</td>
+                        <td>3</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </main>
+
+    </div>
+<footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/monamosad392" target="_blank">LinkedIn</a>
+        <a href="mailto:monamosad392@gmail.com">Gmail</a>
+        <a href="https://github.com/MonaMosad" target="_blank">GitHub</a>
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2026 Happens Now. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+
+    <!-- <div class="container" id="stats">
+    <div class="row">
+
+
+    <div class=" col-6 tableStats">
+        <h4>Top Scorers</h4>
+        <table class="table table-hover align-middle mb-0 custom-table">
+        <thead class="table-dark">
+          <tr>
+            <th>Name</th>
+        
+            <th>Goals</th>
+            <th >Assists</th>
+          </tr>
+        </thead>
+        <tbody id="statsTable"></tbody>
+      </table></div>
+
+
+
+      
+    <div class="col-6  tableStats">
+        <h4>Cards</h4>
+        <table class="table table-hover align-middle mb-0 custom-table">
+        <thead class="table-dark">
+          <tr>
+            <th>Name</th>
+            <th>Yellow Cards</th>
+            <th>Red Cards</th>
+          </tr>
+        </thead>
+        <tbody id="statsCard"></tbody>
+      </table></div>
+</div>
+</div>
+
+
+   
+</div>
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/stats.js"></script>
+</body>
+
+</html>
